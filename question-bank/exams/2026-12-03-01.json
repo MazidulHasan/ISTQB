@@ -1,0 +1,1051 @@
+{
+  "exam_id": "2026-12-03-01",
+  "title": "ISTQB CTFL v4.0.1 - Mock Exam",
+  "variant": "standard",
+  "generated": "2026-12-03",
+  "duration_minutes": 75,
+  "pass_mark_pct": 65,
+  "bank_version": 1,
+  "questions": [
+    {
+      "id": "Q765",
+      "chapter": "5.2",
+      "lo": "FL-5.2.1",
+      "topic": "The Two Factors of Risk",
+      "type": "A",
+      "difficulty": "green",
+      "question": "Which two factors characterize a risk and express its risk level?",
+      "options": {
+        "A": "Coverage and defect density",
+        "B": "Likelihood and impact",
+        "C": "Cost and schedule",
+        "D": "Severity and priority"
+      },
+      "correct": "B",
+      "why_correct": "CTFL 5.2.1: a risk is characterized by risk likelihood (the probability of the risk occurring) and risk impact (the harm caused). Together they express the risk level.",
+      "option_notes": {
+        "A": "These are test metrics.",
+        "B": "Correct.",
+        "C": "These are project constraints.",
+        "D": "These are defect report attributes."
+      },
+      "distractor_note": "Severity and priority also come in a pair, but they describe defects, not risks.",
+      "alt_wording": "What two factors determine risk level?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q750",
+      "chapter": "4.2",
+      "lo": "FL-4.2.2",
+      "topic": "Items Only in 3-Value BVA",
+      "type": "H",
+      "difficulty": "yellow",
+      "question": "A field accepts integers from 10 to 30. Which value is a 3-value BVA coverage item but NOT a 2-value BVA coverage item?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "30"
+      },
+      "correct": "C",
+      "why_correct": "2-value BVA items: 9, 10, 30, 31. 3-value BVA adds the remaining neighbours of each boundary value: 8, 11, 29, 32. Of the options, only 11 is a 3-value item that is not a 2-value item.",
+      "option_notes": {
+        "A": "A 2-value item.",
+        "B": "A 2-value item.",
+        "C": "Correct.",
+        "D": "A 2-value item."
+      },
+      "distractor_note": "3-value BVA always includes all the 2-value items, plus extra neighbours.",
+      "alt_wording": "What does 3-value BVA add to 2-value BVA?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q745",
+      "chapter": "3.2",
+      "lo": "FL-3.2.2",
+      "topic": "Fixing and Reporting in Reviews",
+      "type": "B",
+      "difficulty": "yellow",
+      "question": "After a review meeting, defect reports are created for every defect so that corrective actions can be followed up. Once the exit criteria are reached, the work product is accepted and the review results are reported. Which review activity is this?",
+      "options": {
+        "A": "Individual review",
+        "B": "Communication and analysis",
+        "C": "Fixing and reporting",
+        "D": "Review initiation"
+      },
+      "correct": "C",
+      "why_correct": "CTFL 3.2.2: in fixing and reporting, a defect report is created for every defect so that corrective actions can be followed up. Once the exit criteria are reached, the work product can be accepted, and the review results are reported.",
+      "option_notes": {
+        "A": "Reviewers find and log anomalies on their own.",
+        "B": "Anomalies are analyzed and their status, ownership and actions decided.",
+        "C": "Correct.",
+        "D": "Participants are prepared for the review."
+      },
+      "distractor_note": "Communication and analysis decides what to do; fixing and reporting follows it up and closes the review.",
+      "alt_wording": "Which review activity ends with accepting the work product?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q746",
+      "chapter": "3.2",
+      "lo": "FL-3.2.3",
+      "topic": "The Manager's Review Role",
+      "type": "A",
+      "difficulty": "yellow",
+      "question": "Which review role decides what is to be reviewed and provides resources, such as staff and time?",
+      "options": {
+        "A": "Review leader",
+        "B": "Moderator",
+        "C": "Manager",
+        "D": "Author"
+      },
+      "correct": "C",
+      "why_correct": "CTFL 3.2.3: the manager decides what is to be reviewed and provides resources such as staff and time. The review leader takes overall responsibility, deciding who is involved and organizing when and where the review takes place.",
+      "option_notes": {
+        "A": "The review leader organizes the review and its participants.",
+        "B": "The moderator runs the review meetings.",
+        "C": "Correct.",
+        "D": "The author creates and fixes the work product."
+      },
+      "distractor_note": "Review leader and manager both sound like 'in charge'. The manager provides resources; the review leader organizes.",
+      "alt_wording": "Who provides the resources for a review?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q755",
+      "chapter": "4.2",
+      "lo": "FL-4.2.4",
+      "topic": "Comparing State Transition Coverage Criteria",
+      "type": "D",
+      "difficulty": "red",
+      "question": "Which statement about state transition coverage criteria is correct?",
+      "options": {
+        "A": "Full all transitions coverage should be a minimum for safety-critical software",
+        "B": "All transitions coverage requires exercising only the valid transitions",
+        "C": "Valid transitions coverage is the weakest of the three criteria",
+        "D": "Full all states coverage guarantees full valid transitions coverage"
+      },
+      "correct": "A",
+      "why_correct": "CTFL 4.2.4: all states coverage is weaker than valid transitions coverage. Full valid transitions coverage guarantees full all states coverage, and full all transitions coverage guarantees both. All transitions coverage (valid transitions plus attempted invalid ones) should be a minimum requirement for mission- and safety-critical software.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "It also requires attempting the invalid transitions.",
+        "C": "All states coverage is the weakest.",
+        "D": "Reversed: valid transitions coverage guarantees all states coverage."
+      },
+      "distractor_note": "The first option reverses the direction of the guarantee.",
+      "alt_wording": "Which state transition criterion is recommended for safety-critical software?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q752",
+      "chapter": "4.2",
+      "lo": "FL-4.2.3",
+      "topic": "Feasible Columns With Contradictory Conditions",
+      "type": "H",
+      "difficulty": "red",
+      "question": "A ticket decision table has three Boolean conditions: C1 'Age < 18', C2 'Age >= 65' and C3 'Has student card'. How many FEASIBLE columns does the full table have?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "correct": "B",
+      "why_correct": "The full table has 2^3 = 8 combinations. C1 and C2 cannot both be true (nobody is under 18 and 65 or over), which removes 2 columns (C3 = Y and C3 = N). Feasible columns = 8 - 2 = 6.",
+      "option_notes": {
+        "A": "Removes too many columns.",
+        "B": "Correct.",
+        "C": "Removes only one column; the C3 value doubles the infeasible pair.",
+        "D": "Ignores the infeasible combination."
+      },
+      "distractor_note": "When two conditions contradict each other, every value of the other conditions multiplies the infeasible columns.",
+      "alt_wording": "How many combinations remain after removing the impossible ones?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q770",
+      "chapter": "5.5",
+      "lo": "FL-5.5.1",
+      "topic": "Defect Report Status",
+      "type": "B",
+      "difficulty": "yellow",
+      "question": "A developer has fixed a defect, and the fix is now waiting for the tester to check it. Which defect report status BEST reflects this situation?",
+      "options": {
+        "A": "Waiting to be fixed",
+        "B": "Awaiting confirmation testing",
+        "C": "Deferred to a later release",
+        "D": "Closed after verification"
+      },
+      "correct": "B",
+      "why_correct": "CTFL 5.5 lists example statuses: open, deferred, duplicate, waiting to be fixed, awaiting confirmation testing, re-opened, closed and rejected. A fixed defect waiting to be re-tested is awaiting confirmation testing.",
+      "option_notes": {
+        "A": "The fix has already been made.",
+        "B": "Correct.",
+        "C": "Deferred means the fix is postponed, but here it is done.",
+        "D": "It cannot be closed until the fix is confirmed."
+      },
+      "distractor_note": "The fix is done but not yet confirmed, so the defect cannot be closed yet.",
+      "alt_wording": "What status does a fixed defect have before re-testing?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q763",
+      "chapter": "5.1",
+      "lo": "FL-5.1.5",
+      "topic": "Risk-Based Order With a Dependency",
+      "type": "H",
+      "difficulty": "red",
+      "question": "Test cases have these risk levels (higher = more important) and one dependency:\nTC1: risk 2\nTC2: risk 8\nTC3: risk 5\nTC4: risk 9, can only run after TC1\n\nUsing risk-based prioritization, what is the BEST execution order?",
+      "options": {
+        "A": "TC4, TC2, TC3, TC1",
+        "B": "TC1, TC4, TC2, TC3",
+        "C": "TC2, TC3, TC1, TC4",
+        "D": "TC1, TC2, TC3, TC4"
+      },
+      "correct": "B",
+      "why_correct": "Risk-based prioritization runs the most important risks first. TC4 has the highest risk but depends on TC1, so TC1 runs first, then TC4. Next come TC2 (8) and TC3 (5).",
+      "option_notes": {
+        "A": "Ignores the dependency of TC4 on TC1.",
+        "B": "Correct.",
+        "C": "Delays the highest-risk test to the end.",
+        "D": "Ignores risk, simply following the numbering."
+      },
+      "distractor_note": "A lower-priority test can move forward when a higher-priority test depends on it.",
+      "alt_wording": "How should a dependency change a risk-based execution order?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q733",
+      "chapter": "1.2",
+      "lo": "FL-1.2.2",
+      "topic": "Characteristics of Quality Assurance",
+      "type": "A",
+      "difficulty": "green",
+      "question": "Which statement BEST describes quality assurance (QA)?",
+      "options": {
+        "A": "A process-oriented, preventive approach that improves processes",
+        "B": "A product-oriented, corrective approach that finds defects",
+        "C": "Another name for dynamic testing of the software",
+        "D": "An activity performed only by the independent test team"
+      },
+      "correct": "A",
+      "why_correct": "CTFL 1.2.2: QA is a process-oriented, preventive approach focused on implementing and improving processes. It applies to both development and testing processes and is everyone's responsibility. Testing is product-oriented and corrective.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "This describes testing.",
+        "C": "Testing and QA are not the same.",
+        "D": "QA is the responsibility of everyone on the project."
+      },
+      "distractor_note": "The first option swaps QA with testing. Process and preventive go together; product and corrective go together.",
+      "alt_wording": "How does QA differ from testing in its orientation?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q761",
+      "chapter": "5.1",
+      "lo": "FL-5.1.1",
+      "topic": "Typical Test Plan Content",
+      "type": "C",
+      "difficulty": "green",
+      "question": "Which of the following is typically included in a test plan?",
+      "options": {
+        "A": "Defect reports",
+        "B": "A test completion report",
+        "C": "A risk register",
+        "D": "Test logs"
+      },
+      "correct": "C",
+      "why_correct": "CTFL 5.1.1: typical test plan content includes context of testing, assumptions and constraints, stakeholders, communication, a risk register (product and project risks), the test approach, and budget and schedule.",
+      "option_notes": {
+        "A": "Produced during execution and other activities.",
+        "B": "Produced in test completion.",
+        "C": "Correct.",
+        "D": "Produced in test execution."
+      },
+      "distractor_note": "A plan looks ahead, so it contains risks rather than results.",
+      "alt_wording": "Which item belongs in a test plan?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q743",
+      "chapter": "2.2",
+      "lo": "FL-2.2.1",
+      "topic": "Acceptance Testing Focus",
+      "type": "D",
+      "difficulty": "yellow",
+      "question": "Which statement about acceptance testing is correct?",
+      "options": {
+        "A": "It is normally performed by developers in their environment",
+        "B": "It focuses on the interfaces between components",
+        "C": "It aims mainly at code coverage of the integrated system",
+        "D": "It focuses on validation and readiness for deployment"
+      },
+      "correct": "D",
+      "why_correct": "CTFL 2.2.1: acceptance testing focuses on validation and on demonstrating readiness for deployment, meaning the system fulfils the user's business needs. Ideally it is performed by the intended users. Its forms include UAT, operational, contractual and regulatory acceptance testing, and alpha and beta testing.",
+      "option_notes": {
+        "A": "Component testing.",
+        "B": "Component integration testing.",
+        "C": "Not the focus of acceptance testing.",
+        "D": "Correct."
+      },
+      "distractor_note": "Each wrong option describes a different test level or a white-box goal.",
+      "alt_wording": "What is the main focus of acceptance testing?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q740",
+      "chapter": "2.1",
+      "lo": "FL-2.1.4",
+      "topic": "DevOps Benefits for Testing",
+      "type": "C",
+      "difficulty": "yellow",
+      "question": "Which of these is a BENEFIT of DevOps from a testing perspective?",
+      "options": {
+        "A": "The delivery pipeline must first be defined and established",
+        "B": "Test automation needs additional resources to set up and run",
+        "C": "More visibility of non-functional quality characteristics",
+        "D": "CI/CD tools must be introduced and then kept maintained"
+      },
+      "correct": "C",
+      "why_correct": "CTFL 2.1.4 lists benefits such as fast feedback, shift left through CI, stable test environments through CI/CD, increased visibility of non-functional characteristics, and less repetitive manual testing. Establishing the pipeline, maintaining CI/CD tools and resourcing automation are listed as risks and challenges.",
+      "option_notes": {
+        "A": "A challenge.",
+        "B": "A challenge.",
+        "C": "Correct.",
+        "D": "A challenge."
+      },
+      "distractor_note": "The three wrong options all describe real DevOps facts, but as costs rather than benefits.",
+      "alt_wording": "What does DevOps give testing?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q758",
+      "chapter": "4.4",
+      "lo": "FL-4.4.1",
+      "topic": "Dependence on Tester Skills",
+      "type": "D",
+      "difficulty": "yellow",
+      "question": "Which statement about experience-based test techniques is MOST accurate?",
+      "options": {
+        "A": "They guarantee measurable coverage of the test basis",
+        "B": "They require complete and detailed specifications",
+        "C": "They should only be used after all black-box testing is done",
+        "D": "Their effectiveness depends heavily on the tester's skills"
+      },
+      "correct": "D",
+      "why_correct": "CTFL 4.1: experience-based techniques use the knowledge and experience of testers, and their effectiveness depends heavily on the tester's skills. They can detect defects missed by black-box and white-box techniques, so they complement them.",
+      "option_notes": {
+        "A": "Coverage is hard to assess with these techniques.",
+        "B": "They are especially useful when specifications are poor.",
+        "C": "They complement other techniques; they need not come last.",
+        "D": "Correct."
+      },
+      "distractor_note": "The last option reverses one of the main reasons to use experience-based techniques.",
+      "alt_wording": "What limits the effectiveness of experience-based techniques?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q742",
+      "chapter": "2.2",
+      "lo": "FL-2.2.3",
+      "topic": "Restricted Confirmation Testing",
+      "type": "D",
+      "difficulty": "yellow",
+      "question": "Time and money are short when a defect is fixed. According to CTFL, to what might confirmation testing be restricted?",
+      "options": {
+        "A": "Running only the full regression suite, which includes the area",
+        "B": "Re-running the steps that caused the failure, to check it is gone",
+        "C": "Skipping it, since the developer has already unit-tested the fix",
+        "D": "Reviewing the developer's code change instead of executing any test"
+      },
+      "correct": "B",
+      "why_correct": "CTFL 2.2.3: when time or money is short, confirmation testing might be restricted to simply exercising the test steps that should reproduce the failure caused by the defect, and checking that the failure does not occur.",
+      "option_notes": {
+        "A": "Regression testing checks side effects; it does not confirm the fix.",
+        "B": "Correct.",
+        "C": "CTFL does not suggest skipping confirmation testing.",
+        "D": "A review is static testing, not this form of confirmation testing."
+      },
+      "distractor_note": "Running the regression suite feels thorough, but it answers a different question from confirmation testing.",
+      "alt_wording": "What is the minimum form of confirmation testing?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q766",
+      "chapter": "5.2",
+      "lo": "FL-5.2.4",
+      "topic": "Aims of Risk Monitoring",
+      "type": "B",
+      "difficulty": "yellow",
+      "question": "A team checks that its risk mitigation actions are working, gathers information to improve its risk assessment, and watches for emerging risks. Which activity is this?",
+      "options": {
+        "A": "Risk identification",
+        "B": "Risk assessment",
+        "C": "Risk mitigation",
+        "D": "Risk monitoring"
+      },
+      "correct": "D",
+      "why_correct": "CTFL 5.2.4: product risk control consists of risk mitigation and risk monitoring. Risk monitoring aims to ensure the mitigation actions are effective, to obtain further information to improve risk assessment, and to identify emerging risks.",
+      "option_notes": {
+        "A": "Identification generates the initial list of risks.",
+        "B": "Assessment categorizes, rates and prioritizes risks.",
+        "C": "Mitigation implements the actions to reduce risk.",
+        "D": "Correct."
+      },
+      "distractor_note": "Spotting emerging risks sounds like identification, but in CTFL it is one of the aims of monitoring.",
+      "alt_wording": "Which risk activity checks that mitigation actions are effective?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q754",
+      "chapter": "4.2",
+      "lo": "FL-4.2.4",
+      "topic": "Valid Transitions Coverage Percentage",
+      "type": "H",
+      "difficulty": "yellow",
+      "question": "A media player has these valid transitions:\n- Stopped --play--> Playing\n- Playing --pause--> Paused\n- Paused --play--> Playing\n- Playing --stop--> Stopped\n- Paused --stop--> Stopped\n\nOne test case runs: Stopped > Playing > Paused > Stopped. What valid transitions coverage does it achieve?",
+      "options": {
+        "A": "40%",
+        "B": "60%",
+        "C": "75%",
+        "D": "100%"
+      },
+      "correct": "B",
+      "why_correct": "There are 5 valid transitions. The test exercises Stopped-play-Playing, Playing-pause-Paused and Paused-stop-Stopped: 3 of 5 = 60%. Paused-play-Playing and Playing-stop-Stopped are not exercised.",
+      "option_notes": {
+        "A": "Counts only 2 transitions.",
+        "B": "Correct.",
+        "C": "Divides by the 4 states visited instead of transitions.",
+        "D": "This test achieves 100% all states coverage, not valid transitions coverage."
+      },
+      "distractor_note": "Visiting all three states gives 100% all states coverage, which is a weaker criterion.",
+      "alt_wording": "How many of the five valid transitions does this test exercise?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q732",
+      "chapter": "1.1",
+      "lo": "FL-1.1.1",
+      "topic": "Compliance as a Test Objective",
+      "type": "B",
+      "difficulty": "yellow",
+      "question": "A bank tests its new mobile app against the national accessibility law before launch. Which test objective is MOST directly served?",
+      "options": {
+        "A": "Validating that the app works as its users expect",
+        "B": "Ensuring the required coverage of the test object",
+        "C": "Verifying compliance with legal requirements",
+        "D": "Causing failures and finding defects in the code"
+      },
+      "correct": "C",
+      "why_correct": "CTFL 1.1.1 lists verifying whether a test object complies with contractual, legal and regulatory requirements as a typical test objective. Testing against a law is exactly that.",
+      "option_notes": {
+        "A": "Validation is about stakeholder expectations, not a law.",
+        "B": "Coverage is about how much has been exercised.",
+        "C": "Correct.",
+        "D": "Always part of testing, but not the objective the scenario points to."
+      },
+      "distractor_note": "Accessibility also benefits users, but the scenario names the law as the reference point.",
+      "alt_wording": "Which test objective concerns meeting laws and regulations?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q738",
+      "chapter": "1.5",
+      "lo": "FL-1.5.1",
+      "topic": "Communicating Bad News",
+      "type": "B",
+      "difficulty": "yellow",
+      "question": "A developer becomes defensive whenever a tester reports defects in their code. According to CTFL, what should the tester do?",
+      "options": {
+        "A": "Escalate every defect directly to the project manager",
+        "B": "Communicate information about defects in a constructive way",
+        "C": "Stop reporting minor defects to keep the relationship good",
+        "D": "Report defects only through formal written documents"
+      },
+      "correct": "B",
+      "why_correct": "CTFL 1.5.1: testers are often the bearers of bad news, and test results may be seen as criticism of the product and its author. Confirmation bias can make it hard to accept disagreeing information. Information about defects and failures should therefore be communicated constructively.",
+      "option_notes": {
+        "A": "Escalating everything damages collaboration.",
+        "B": "Correct.",
+        "C": "Defects must still be reported.",
+        "D": "The channel is not the issue; the way of communicating is."
+      },
+      "distractor_note": "Formal reports can sound neutral, but CTFL's advice is about HOW defects are communicated, not the channel.",
+      "alt_wording": "How should testers handle defects being seen as criticism?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q756",
+      "chapter": "4.3",
+      "lo": "FL-4.3.1",
+      "topic": "Achieving 100% Statement Coverage",
+      "type": "H",
+      "difficulty": "yellow",
+      "question": "Consider this pseudocode:\n\n1  read x\n2  if x > 0 then\n3      y = x * 2\n4  else\n5      y = 0\n6  endif\n7  print y\n\nWhich set of tests achieves 100% statement coverage?",
+      "options": {
+        "A": "x = 5",
+        "B": "x = 1 and x = 2",
+        "C": "x = 0 and x = -3",
+        "D": "x = 5 and x = -1"
+      },
+      "correct": "D",
+      "why_correct": "Line 3 needs x > 0 and line 5 needs x <= 0. Only the last set has one value of each: 5 runs line 3, and -1 runs line 5.",
+      "option_notes": {
+        "A": "Line 5 is never executed.",
+        "B": "Both values take the THEN branch; line 5 is missed.",
+        "C": "Both values take the ELSE branch; line 3 is missed.",
+        "D": "Correct."
+      },
+      "distractor_note": "Two test values are not enough if both take the same branch.",
+      "alt_wording": "Which tests execute both the THEN and the ELSE statements?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q768",
+      "chapter": "5.3",
+      "lo": "FL-5.3.3",
+      "topic": "Dashboards for Test Status",
+      "type": "G",
+      "difficulty": "green",
+      "question": "A team uses a burn-down chart and a task board to show test status. Which means of communicating test status are these examples of?",
+      "options": {
+        "A": "Formal test reports",
+        "B": "Dashboards",
+        "C": "Electronic communication channels",
+        "D": "Online documentation"
+      },
+      "correct": "B",
+      "why_correct": "CTFL 5.3.3 lists dashboards, such as CI/CD dashboards, task boards and burn-down charts, as one option for communicating test status, alongside verbal communication, electronic channels, online documentation and formal test reports.",
+      "option_notes": {
+        "A": "Formal reports follow templates.",
+        "B": "Correct.",
+        "C": "Email and chat.",
+        "D": "Documentation published online."
+      },
+      "distractor_note": "They are visual and often online, but CTFL groups them as dashboards.",
+      "alt_wording": "Which communication option includes burn-down charts?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q748",
+      "chapter": "4.2",
+      "lo": "FL-4.2.1",
+      "topic": "Each Choice Minimum From Scratch",
+      "type": "H",
+      "difficulty": "yellow",
+      "question": "A mobile app is tested across two independent parameters:\n- Platform: Android, iOS, Web\n- Language: EN, FR, DE, ES, AR\n\nWhat is the minimum number of test cases needed for 100% Each Choice coverage?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "8",
+        "D": "15"
+      },
+      "correct": "B",
+      "why_correct": "Each Choice coverage requires every partition of every parameter to be used at least once. The parameter with the most partitions (Language, 5) sets the minimum: 5 test cases, with each Platform value reused as needed.",
+      "option_notes": {
+        "A": "Too few to cover all five languages.",
+        "B": "Correct.",
+        "C": "Adds the counts (3 + 5) instead of taking the maximum.",
+        "D": "All combinations (3 x 5)."
+      },
+      "distractor_note": "Adding or multiplying counts are both traps; Each Choice needs the largest count.",
+      "alt_wording": "What determines the minimum for Each Choice coverage?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q757",
+      "chapter": "4.3",
+      "lo": "FL-4.3.3",
+      "topic": "Defects White-Box Testing May Miss",
+      "type": "D",
+      "difficulty": "yellow",
+      "question": "Which defect is white-box testing LEAST likely to detect?",
+      "options": {
+        "A": "A statement that is never executed by any test",
+        "B": "A decision whose FALSE outcome is never taken",
+        "C": "An incorrect calculation inside a tested branch",
+        "D": "A required feature that was never implemented"
+      },
+      "correct": "D",
+      "why_correct": "CTFL 4.3.3: a weakness of white-box techniques is that if the software does not implement one or more requirements, white-box testing may not detect the resulting defects of omission. It can only exercise code that exists.",
+      "option_notes": {
+        "A": "Coverage analysis reveals unexecuted statements.",
+        "B": "Branch coverage reveals untaken decision outcomes.",
+        "C": "Executing the branch with suitable data can reveal it.",
+        "D": "Correct."
+      },
+      "distractor_note": "White-box testing looks at existing code, so missing code is its blind spot.",
+      "alt_wording": "What kind of defect is white-box testing weakest at finding?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q736",
+      "chapter": "1.4",
+      "lo": "FL-1.4.1",
+      "topic": "Test Design Answers How to Test",
+      "type": "C",
+      "difficulty": "green",
+      "question": "Which test activity answers the question 'how to test?'",
+      "options": {
+        "A": "Test planning",
+        "B": "Test analysis",
+        "C": "Test design",
+        "D": "Test execution"
+      },
+      "correct": "C",
+      "why_correct": "CTFL 1.4.1: test analysis answers 'what to test?' in terms of measurable coverage criteria. Test design answers 'how to test?', elaborating test conditions into test cases and other testware.",
+      "option_notes": {
+        "A": "Planning defines objectives and the approach.",
+        "B": "Analysis answers 'what to test?'.",
+        "C": "Correct.",
+        "D": "Execution runs the tests."
+      },
+      "distractor_note": "Analysis and design are the close pair: what comes before how.",
+      "alt_wording": "Which activity turns test conditions into test cases?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q735",
+      "chapter": "1.3",
+      "lo": "FL-1.3.1",
+      "topic": "Testing Shows Presence of Defects",
+      "type": "B",
+      "difficulty": "yellow",
+      "question": "Before a release, a manager asks the test lead to sign a statement that the software is defect-free, because all planned tests passed. Which principle explains why the test lead should not sign?",
+      "options": {
+        "A": "Testing shows the presence, not the absence, of defects",
+        "B": "Defects cluster together",
+        "C": "Early testing saves time and money",
+        "D": "Testing is context dependent"
+      },
+      "correct": "A",
+      "why_correct": "CTFL 1.3: testing can show that defects are present, but cannot prove that there are none. It reduces the probability of undiscovered defects, but even if no defects are found, testing cannot prove the test object is correct.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "Clustering is about where defects concentrate.",
+        "C": "Early testing is about cost and timing.",
+        "D": "Context dependence is about different approaches for different contexts."
+      },
+      "distractor_note": "Passing all tests feels like proof, but it only shows that those tests found no defects.",
+      "alt_wording": "Can passing tests prove that software has no defects?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q739",
+      "chapter": "2.1",
+      "lo": "FL-2.1.2",
+      "topic": "Corresponding Test Activities",
+      "type": "D",
+      "difficulty": "yellow",
+      "question": "Which good testing practice ensures that ALL development activities are subject to quality control?",
+      "options": {
+        "A": "Testers review work products as soon as drafts are available",
+        "B": "Each test level has specific and different objectives",
+        "C": "Test analysis and design start in the matching development phase",
+        "D": "Every development activity has a corresponding test activity"
+      },
+      "correct": "D",
+      "why_correct": "CTFL 2.1.2: for every software development activity there is a corresponding test activity, so that all development activities are subject to quality control.",
+      "option_notes": {
+        "A": "This supports early testing and shift left.",
+        "B": "This avoids redundancy between levels.",
+        "C": "This is about timing of test analysis and design.",
+        "D": "Correct."
+      },
+      "distractor_note": "All four are good practices; only one is explained by 'all development activities are subject to quality control'.",
+      "alt_wording": "Which practice puts every development activity under quality control?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q751",
+      "chapter": "4.2",
+      "lo": "FL-4.2.2",
+      "topic": "Boundary of an Open Condition",
+      "type": "H",
+      "difficulty": "yellow",
+      "question": "A car dashboard shows a warning when the speed (integer km/h) is greater than 120. Which pair is the 2-value BVA coverage items for this boundary?",
+      "options": {
+        "A": "119 and 120",
+        "B": "120 and 121",
+        "C": "119 and 121",
+        "D": "121 and 122"
+      },
+      "correct": "B",
+      "why_correct": "The partitions are 'no warning' (120 or less) and 'warning' (121 or more). The boundary values are the largest value of the first partition (120) and the smallest of the second (121).",
+      "option_notes": {
+        "A": "119 is not a boundary value; 121 is missing.",
+        "B": "Correct.",
+        "C": "Skips 120, the last value without a warning.",
+        "D": "122 is not a boundary value; 120 is missing."
+      },
+      "distractor_note": "'Greater than 120' means 120 itself gives no warning, so 120 and 121 are the boundary values.",
+      "alt_wording": "What are the boundary values for 'speed > 120'?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q767",
+      "chapter": "5.3",
+      "lo": "FL-5.3.2",
+      "topic": "Test Completion Report Content",
+      "type": "C",
+      "difficulty": "yellow",
+      "question": "Which item is typically included in a test COMPLETION report?",
+      "options": {
+        "A": "Unmitigated risks and defects not fixed",
+        "B": "Daily status of the current build pipeline",
+        "C": "Individual performance ratings of the testers",
+        "D": "Testing planned for the next reporting period"
+      },
+      "correct": "A",
+      "why_correct": "CTFL 5.3.2: typical test completion reports include a test summary, an evaluation of testing and product quality against the plan, deviations from the plan, impediments and workarounds, test metrics, unmitigated risks and defects not fixed, and lessons learned.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "Day-to-day status belongs on dashboards or progress reports.",
+        "C": "Not test report content.",
+        "D": "This belongs in a test progress report."
+      },
+      "distractor_note": "Looking ahead to the next period belongs to progress reports; the completion report looks back.",
+      "alt_wording": "What does a completion report say about remaining risks and defects?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q747",
+      "chapter": "4.1",
+      "lo": "FL-4.1.1",
+      "topic": "How Black-Box Coverage Is Measured",
+      "type": "C",
+      "difficulty": "yellow",
+      "question": "A tester reports coverage as the percentage of acceptance criteria exercised by the tests. Which category of test technique does this kind of coverage measure belong to?",
+      "options": {
+        "A": "Black-box",
+        "B": "White-box",
+        "C": "Experience-based",
+        "D": "Static analysis"
+      },
+      "correct": "A",
+      "why_correct": "CTFL 4.1: for black-box techniques, coverage is measured based on the items tested in the test basis (such as requirements or acceptance criteria). For white-box techniques, coverage is measured based on items tested within a selected structure, such as code.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "White-box coverage measures items in a structure such as code.",
+        "C": "Experience-based techniques often have no formal coverage measure.",
+        "D": "Static analysis is not a test technique category here."
+      },
+      "distractor_note": "Acceptance criteria belong to the test basis, which is the basis for black-box coverage.",
+      "alt_wording": "Which category measures coverage against the test basis?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q749",
+      "chapter": "4.2",
+      "lo": "FL-4.2.1",
+      "topic": "Values in the Same Partition",
+      "type": "C",
+      "difficulty": "green",
+      "question": "A quantity field accepts integers from 1 to 50. Which pair of values belongs to the SAME equivalence partition?",
+      "options": {
+        "A": "0 and -5",
+        "B": "0 and 1",
+        "C": "50 and 51",
+        "D": "25 and 51"
+      },
+      "correct": "A",
+      "why_correct": "The partitions are: below 1 (invalid), 1-50 (valid) and above 50 (invalid). 0 and -5 are both below 1, so they are in the same invalid partition. Every other pair crosses a boundary.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "0 is invalid, 1 is valid.",
+        "C": "50 is valid, 51 is invalid.",
+        "D": "25 is valid, 51 is invalid."
+      },
+      "distractor_note": "Values that sit next to each other, such as 0 and 1, can still be in different partitions.",
+      "alt_wording": "Which two values would the system process in the same way?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q759",
+      "chapter": "4.4",
+      "lo": "FL-4.4.2",
+      "topic": "Contents of a Test Charter",
+      "type": "A",
+      "difficulty": "green",
+      "question": "In session-based exploratory testing, what does the test charter contain to guide the testing?",
+      "options": {
+        "A": "Expected results for every step",
+        "B": "The defect reports from the session",
+        "C": "Detailed test scripts",
+        "D": "Test objectives"
+      },
+      "correct": "D",
+      "why_correct": "CTFL 4.4.2: in session-based testing, the tester uses a test charter containing test objectives to guide the testing within a time box. Test session sheets may document the steps and discoveries.",
+      "option_notes": {
+        "A": "Tests are designed and evaluated during the session.",
+        "B": "Defect reports come out of the session; they do not guide it.",
+        "C": "Exploratory testing does not use detailed scripts.",
+        "D": "Correct."
+      },
+      "distractor_note": "A charter gives direction, not steps.",
+      "alt_wording": "What guides an exploratory test session?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q753",
+      "chapter": "4.2",
+      "lo": "FL-4.2.3",
+      "topic": "Decision Table Notation",
+      "type": "A",
+      "difficulty": "green",
+      "question": "In a minimized decision table, what does a '-' entry for a condition mean?",
+      "options": {
+        "A": "The combination of conditions is infeasible",
+        "B": "The condition has not yet been analyzed by the team",
+        "C": "The action must not be performed in that rule",
+        "D": "The condition's value does not affect the outcome"
+      },
+      "correct": "D",
+      "why_correct": "CTFL 4.2.3: in decision tables, '-' means the value of the condition is irrelevant for the action outcome, while 'N/A' means the condition is infeasible for a given rule. For actions, 'X' means the action should occur and blank means it should not.",
+      "option_notes": {
+        "A": "Infeasible is marked 'N/A'.",
+        "B": "Not a decision table notation.",
+        "C": "A blank action cell means 'no action'.",
+        "D": "Correct."
+      },
+      "distractor_note": "'-' and 'N/A' are often confused: irrelevant versus impossible.",
+      "alt_wording": "What does '-' mean in a decision table?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q764",
+      "chapter": "5.1",
+      "lo": "FL-5.1.7",
+      "topic": "Testing Quadrant Q1",
+      "type": "C",
+      "difficulty": "yellow",
+      "question": "Component tests and component integration tests that should be automated and included in the CI process belong to which testing quadrant?",
+      "options": {
+        "A": "Q1 - technology facing, support the team",
+        "B": "Q2 - business facing, support the team",
+        "C": "Q3 - business facing, critique the product",
+        "D": "Q4 - technology facing, critique the product"
+      },
+      "correct": "A",
+      "why_correct": "CTFL 5.1.7: Q1 (technology facing, support the team) contains component tests and component integration tests, which should be automated and included in the CI process.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "Q2 holds functional tests, examples, story tests, prototypes, API tests and simulations.",
+        "C": "Q3 holds exploratory, usability and user acceptance testing.",
+        "D": "Q4 holds smoke tests and non-functional tests except usability."
+      },
+      "distractor_note": "Q4 is also technology facing and often automated, but it critiques the product instead of guiding development.",
+      "alt_wording": "Which quadrant contains component tests?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q762",
+      "chapter": "5.1",
+      "lo": "FL-5.1.4",
+      "topic": "Three-Point Estimate Calculation",
+      "type": "H",
+      "difficulty": "yellow",
+      "question": "Experts estimate a test task as: optimistic a = 3, most likely m = 6, pessimistic b = 15 person-days. Using CTFL three-point estimation, what is the estimate?",
+      "options": {
+        "A": "8 +/- 2 person-days",
+        "B": "7 +/- 12 person-days",
+        "C": "7 +/- 2 person-days",
+        "D": "6 +/- 2 person-days"
+      },
+      "correct": "C",
+      "why_correct": "E = (a + 4m + b) / 6 = (3 + 24 + 15) / 6 = 42 / 6 = 7. SD = (b - a) / 6 = (15 - 3) / 6 = 2. Estimate: 7 +/- 2 person-days.",
+      "option_notes": {
+        "A": "The simple average (3 + 6 + 15) / 3 = 8.",
+        "B": "Forgets to divide (b - a) by 6.",
+        "C": "Correct.",
+        "D": "Uses only m."
+      },
+      "distractor_note": "The simple average ignores the weighting of 4 on the most likely value.",
+      "alt_wording": "Apply E = (a + 4m + b)/6 and SD = (b - a)/6.",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q760",
+      "chapter": "4.5",
+      "lo": "FL-4.5.3",
+      "topic": "Good ATDD Test Cases",
+      "type": "D",
+      "difficulty": "yellow",
+      "question": "Which statement describes a good practice for ATDD test cases?",
+      "options": {
+        "A": "They should go beyond the story to anticipate future requirements",
+        "B": "Negative test cases should be written before any positive ones",
+        "C": "They should be written in technical code so they can be automated at once",
+        "D": "No two test cases should describe the same characteristics of the story"
+      },
+      "correct": "D",
+      "why_correct": "CTFL 4.5.3: ATDD test cases must cover all characteristics of the user story without going beyond it, no two test cases should describe the same characteristics, and they should be understandable to stakeholders. Positive tests usually come first.",
+      "option_notes": {
+        "A": "They should not go beyond the story.",
+        "B": "Positive tests usually come first.",
+        "C": "They should be understandable to stakeholders, typically in natural language.",
+        "D": "Correct."
+      },
+      "distractor_note": "Automation is possible later, but stakeholder readability comes first.",
+      "alt_wording": "What makes a set of ATDD test cases well formed?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q769",
+      "chapter": "5.4",
+      "lo": "FL-5.4.1",
+      "topic": "What Configuration Management Ensures",
+      "type": "D",
+      "difficulty": "yellow",
+      "question": "Which of the following does configuration management ensure, to support testing?",
+      "options": {
+        "A": "Configuration items are uniquely identified and version controlled",
+        "B": "The test environment is identical to the production environment",
+        "C": "Every defect found is fixed before a new baseline is created",
+        "D": "Test cases are always executed in order of their risk level"
+      },
+      "correct": "A",
+      "why_correct": "CTFL 5.4: CM ensures that all configuration items, including test items, are uniquely identified, version controlled, tracked for changes and related to each other so that traceability is maintained, and that documentation and software items are referenced unambiguously in testware.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "CM records environment configurations; it does not make them identical to production.",
+        "C": "CM records baselines; it does not require all defects fixed.",
+        "D": "That is test case prioritization."
+      },
+      "distractor_note": "Baselines belong to CM, but CM does not decide when defects are fixed.",
+      "alt_wording": "What does configuration management guarantee for testware and test items?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q737",
+      "chapter": "1.4",
+      "lo": "FL-1.4.2",
+      "topic": "Business Domain as a Contextual Factor",
+      "type": "B",
+      "difficulty": "yellow",
+      "question": "A team testing medical device software must follow strict regulations and produces far more detailed testware than its previous e-commerce project. Which contextual factor MOST directly explains this?",
+      "options": {
+        "A": "Business domain",
+        "B": "Team members",
+        "C": "Tools",
+        "D": "Technical factors"
+      },
+      "correct": "A",
+      "why_correct": "CTFL 1.4.2: the business domain factor includes the criticality of the test object, identified risks, market needs and specific legal regulations. These factors affect, among other things, the level of detail of testware.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "Skills and availability of people are not the driver here.",
+        "C": "Tool availability is not mentioned.",
+        "D": "Software type and architecture are not the driver here."
+      },
+      "distractor_note": "Medical devices involve technology, but the regulation and criticality belong to the business domain factor.",
+      "alt_wording": "Which context factor covers legal regulations and criticality?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q734",
+      "chapter": "1.2",
+      "lo": "FL-1.2.3",
+      "topic": "Purpose of Root Cause Analysis",
+      "type": "D",
+      "difficulty": "yellow",
+      "question": "Why is root cause analysis performed when a failure occurs or a defect is identified?",
+      "options": {
+        "A": "To reproduce the failure so that it can be confirmed as a defect",
+        "B": "To decide who should be held responsible for the defect",
+        "C": "To measure the severity of the defect for the defect report",
+        "D": "To prevent similar failures or defects, or reduce how often they occur"
+      },
+      "correct": "D",
+      "why_correct": "CTFL 1.2.3: root causes are identified through root cause analysis, typically when a failure occurs or a defect is identified. Addressing the root cause is believed to prevent further similar failures or defects, or reduce their frequency.",
+      "option_notes": {
+        "A": "Reproduction is part of debugging, not root cause analysis.",
+        "B": "Blaming individuals is not the purpose.",
+        "C": "Severity is assessed when the defect is reported.",
+        "D": "Correct."
+      },
+      "distractor_note": "Reproducing a failure is an early debugging step. Root cause analysis looks deeper, at why the error happened in the first place.",
+      "alt_wording": "What is the benefit of addressing root causes?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q744",
+      "chapter": "3.1",
+      "lo": "FL-3.1.1",
+      "topic": "Work Products Unsuitable for Static Testing",
+      "type": "E",
+      "difficulty": "yellow",
+      "question": "Which work product is NOT appropriate for static testing?",
+      "options": {
+        "A": "A product backlog item for the next sprint",
+        "B": "A test plan for system testing",
+        "C": "Third-party executable code",
+        "D": "A contract with a software supplier"
+      },
+      "correct": "C",
+      "why_correct": "CTFL 3.1.1: almost any work product can be examined using static testing, including backlog items, test plans and contracts. Work products that are hard for humans to interpret and should not be analyzed by tools - such as third-party executable code, for legal reasons - are not appropriate.",
+      "option_notes": {
+        "A": "Examinable.",
+        "B": "Examinable.",
+        "C": "NOT appropriate - this is the answer.",
+        "D": "Examinable."
+      },
+      "distractor_note": "Contracts are legal documents, but they can be read and understood, so they can be reviewed.",
+      "alt_wording": "Which work product is excluded from static testing?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q771",
+      "chapter": "6.1",
+      "lo": "FL-6.1.1",
+      "topic": "Non-Functional Testing Tools",
+      "type": "B",
+      "difficulty": "yellow",
+      "question": "A team needs to simulate 10,000 concurrent users to check response times. Which type of tool is MOST suitable?",
+      "options": {
+        "A": "A test management tool",
+        "B": "A static testing tool",
+        "C": "A non-functional testing tool",
+        "D": "A collaboration tool"
+      },
+      "correct": "C",
+      "why_correct": "CTFL 6.1: non-functional testing tools allow the tester to perform non-functional testing that is difficult or impossible to perform manually, such as generating the load of thousands of concurrent users.",
+      "option_notes": {
+        "A": "Manages tests, requirements and defects.",
+        "B": "Supports reviews and static analysis.",
+        "C": "Correct.",
+        "D": "Facilitates communication."
+      },
+      "distractor_note": "The decisive phrase is 'difficult or impossible to perform manually'.",
+      "alt_wording": "Which tool type supports load testing?",
+      "created": "2026-12-03"
+    },
+    {
+      "id": "Q741",
+      "chapter": "2.1",
+      "lo": "FL-2.1.6",
+      "topic": "What Retrospectives Discuss",
+      "type": "A",
+      "difficulty": "green",
+      "question": "Which question is typically discussed in a retrospective?",
+      "options": {
+        "A": "What was successful and should be retained?",
+        "B": "Who caused the defects that reached production?",
+        "C": "Which tester found the most defects this iteration?",
+        "D": "Which test cases should be deleted from the suite?"
+      },
+      "correct": "A",
+      "why_correct": "CTFL 2.1.6: retrospectives discuss what was successful and should be retained, what was not successful and could be improved, and how to incorporate the improvements and retain the successes in the future.",
+      "option_notes": {
+        "A": "Correct.",
+        "B": "Blame is not the purpose.",
+        "C": "Retrospectives are not about individual scoring.",
+        "D": "Not a typical retrospective question."
+      },
+      "distractor_note": "Retrospectives look at the process, not at individuals.",
+      "alt_wording": "What do participants discuss in a retrospective?",
+      "created": "2026-12-03"
+    }
+  ]
+}
